@@ -13,7 +13,7 @@ public class SearchFile {
 
         String[] command = input.nextLine().trim().split("\\s+", 3);
         if (command.length != 3 || !command[0].equals("search")) {
-            System.err.println("Usage: search <pattern> <file>");
+            System.out.println("Usage: search <pattern> <file>");
             input.close();
             return;
         }
